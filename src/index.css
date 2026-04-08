@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Public+Sans:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-manrope: "Manrope", sans-serif;
+  --font-public-sans: "Public Sans", sans-serif;
+
+  --color-surface: #00132e;
+  --color-surface-container: #0c203b;
+  --color-surface-container-low: #071c36;
+  --color-surface-container-high: #182a46;
+  --color-surface-container-highest: #233551;
+  
+  --color-primary: #cbbeff;
+  --color-primary-container: #6c3bff;
+  --color-on-primary-container: #eae2ff;
+  
+  --color-secondary: #c4c7ca;
+  --color-tertiary: #b5c7ea;
+  
+  --color-on-surface: #d6e3ff;
+  --color-on-surface-variant: #cac3d9;
+  
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-public-sans antialiased;
+  }
+}
+
+.glass-panel {
+  background: rgba(35, 53, 81, 0.6);
+  backdrop-filter: blur(12px);
+}
+
+.violet-gradient {
+  background: linear-gradient(135deg, #6C3BFF 0%, #cbbeff 100%);
+}
+
+.orb-glow {
+  box-shadow: 0 0 40px rgba(203, 190, 255, 0.2);
+}
+
+.luminary-shadow {
+  box-shadow: 0 20px 40px rgba(0, 19, 46, 0.4);
+}
